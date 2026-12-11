@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curaos-support-manager"
+version = "0.1.0"
+description = "IMAP diagnostics for a mail-gated support manager"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.4", "ruff>=0.11"]
+
+[project.scripts]
+csm-diagnose = "csm.diagnose:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

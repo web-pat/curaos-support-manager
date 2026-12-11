@@ -1,0 +1,7 @@
+[imap]
+host = "mail.example.test"
+port = 993
+tls = "implicit" # Use "starttls" and port 143 only if the test account requires STARTTLS.
+username = "diagnostics@example.test"
+mailbox = "INBOX"
+timeout = 15
